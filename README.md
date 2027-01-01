@@ -14,7 +14,8 @@ To run this program, you need to have installed:
    ```
 2. Run the Python script:
    ```bash
-   python grades-analytics.py
+   python analysis_pandas.py
+   python analysis_sql.py
 
 
 ## Example result

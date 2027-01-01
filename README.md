@@ -1,6 +1,6 @@
 # Student Grades Analysis
 
-This project shows a table of students, their average grades, and the top three students by the sum of their math and physics grades.
+This project shows the name,  city, class,math and physics grades of 15 students,along their average grades by city,failing students,the best student and the top three students based on the sum of math and physics grades.
 
 ## Requirements
 To run this program, you need to have installed:
@@ -20,7 +20,7 @@ To run this program, you need to have installed:
 
 
 ## Example result
-After running the script, the console will display the final tables (average grades and the top 3 students), for example:
+After running the script, the console will display the final tables (average math and physics grades and the top 3 students), for example:
 ```text
      name  math  physics  total
 13  Wanya     5        4      9

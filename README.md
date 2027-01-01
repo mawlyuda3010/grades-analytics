@@ -6,6 +6,7 @@ This project shows a table of students, their average grades, and the top three 
 To run this program, you need to have installed:
 - Python 3.x
 - The `pandas` library
+- sqlite3
 
 ## How to run
 1. First, install the required library in your terminal:

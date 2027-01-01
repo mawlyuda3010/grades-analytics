@@ -1,4 +1,5 @@
 
+
 import pandas as pd
 
 data = {
@@ -32,5 +33,6 @@ df["total"] = df["math"] + df["physics"]
 best_student = df.sort_values(by="total", ascending=False).head(1)
 print(best_student[["name", "math", "physics", "total"]])
 print("--- 3. Top 3 students ---")
-best_3_student = df.sort_values(by=["total", "name"],ascending=False).head(3)
+best_3_student = df.sort_values(by=["total", "name"], ascending=[False, True]).head(3)
+
 print(best_3_student[["name", "math", "physics", "total"]])

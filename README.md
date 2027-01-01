@@ -14,19 +14,16 @@ To run this program, you need to have installed:
    ```
 2. Run the Python script:
    ```bash
-   python main.py
-   ```
-*(Замени `main.py` на реальное название твоего файла с кодом)*
+   python grades-analytics.py
+
 
 ## Example result
 After running the script, the console will display the final tables (average grades and the top 3 students), for example:
 ```text
-Top 3 students:
-    name  total_grade
-0  Wanya            9
-1    Eva            8
-2   Anna            7
-```
+     name  math  physics  total
+13  Wanya     5        4      9
+8    Jeri     4        4      8
+4    Lena     3        5      8
 
 
 

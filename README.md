@@ -6,7 +6,7 @@ This project analyzes the grades of 15 students. It shows the average grades by 
 To run this program, you need to have installed:
 - Python 3.x
 - The `pandas` library
-- sqlite3 (included with Python).
+- sqlite3 (included with Python)
 
 ## How to run
 1. First, install the required library in your terminal:

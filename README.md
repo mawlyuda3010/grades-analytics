@@ -1,12 +1,12 @@
 # Student Grades Analysis
 
-This project shows the name,  city, class,math and physics grades of 15 students,along their average grades by city,failing students,the best student and the top three students based on the sum of math and physics grades.
+This project analyzes the grades of 15 students. It shows the average grades by city, the failing students, the best student, and the top three students by the sum of their math and physics grades.
 
 ## Requirements
 To run this program, you need to have installed:
 - Python 3.x
 - The `pandas` library
-- sqlite3
+- sqlite3 (included with Python).
 
 ## How to run
 1. First, install the required library in your terminal:

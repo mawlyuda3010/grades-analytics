@@ -27,7 +27,8 @@ After running the script, the console will display the final tables (average mat
 8    Jeri     4        4      8
 4    Lena     3        5      8
 
-
+![Average math and physics grades by city]
+ (math_physics_by_city.png)
 
 
 
